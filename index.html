@@ -1,0 +1,107 @@
+cat <<'EOF' > ~/saiam-portfolio/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saiam Jamal | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">Saiam Jamal</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="container">
+      <span class="pill">BSCS • FA24-BSCS-0008</span>
+      <h1>Hi, I'm Saiam Jamal</h1>
+      <p>Aspiring Software Engineer • Ubuntu Linux & Docker Enthusiast</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#projects">Explore Projects</a>
+        <a class="btn ghost" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="about" class="card accent-cyan">
+      <h2>About Me</h2>
+      <p>
+        I am Saiam Jamal, a Computer Science undergraduate passionate about operating systems,
+        containerized deployments, and building clean, responsive web experiences for both desktop
+        and mobile screens.
+      </p>
+    </section>
+
+    <section id="education" class="card accent-purple">
+      <h2>Education</h2>
+      <div class="item">
+        <h3>Bachelor of Science in Computer Science (BSCS)</h3>
+        <p><strong>Student ID:</strong> FA24-BSCS-0008</p>
+        <p><strong>Key Coursework:</strong> Operating Systems, Data Structures & Algorithms, Object-Oriented Programming, Database Systems.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="card accent-pink">
+      <h2>Skills</h2>
+      <div class="chips">
+        <span class="chip c1">HTML5 & CSS3</span>
+        <span class="chip c2">C / C++</span>
+        <span class="chip c3">Ubuntu Linux</span>
+        <span class="chip c4">Docker & Nginx</span>
+        <span class="chip c5">Git & GitHub</span>
+        <span class="chip c6">Shell Scripting</span>
+      </div>
+    </section>
+
+    <section id="projects" class="card accent-amber">
+      <h2>Projects</h2>
+      <div class="grid-2">
+        <article class="mini-card">
+          <h3>Containerized Personal Portfolio</h3>
+          <p>Developed a responsive portfolio site, containerized it with <code>nginx:alpine</code>, ran it locally on port 8081, and published it via GitHub Pages.</p>
+        </article>
+        <article class="mini-card">
+          <h3>OS Process & Synchronization Lab</h3>
+          <p>Implemented synchronization concepts and investigated Linux process isolation, sockets, and resource limits.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="achievements" class="card accent-emerald">
+      <h2>Achievements & Certifications</h2>
+      <ul class="clean-list">
+        <li>Completed Ubuntu Linux containerization & port-mapping practicals (OEL 1).</li>
+        <li>Hands-on Git terminal workflows, branching, and public GitHub Pages deployment.</li>
+        <li>Active participant in university coding and systems lab exercises.</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card accent-indigo">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <p><strong>Name:</strong> Saiam Jamal</p>
+        <p><strong>Student ID:</strong> FA24-BSCS-0008</p>
+        <p><strong>Email:</strong> saiam.jamal@example.com</p>
+        <p><strong>GitHub:</strong> https://github.com/<saiam-username>/saiam-portfolio</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2026 Saiam Jamal (FA24-BSCS-0008) • Built for OS Lab OEL 1</div>
+  </footer>
+</body>
+</html>
+EOF
